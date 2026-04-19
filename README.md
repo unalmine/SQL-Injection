@@ -1,6 +1,6 @@
 # SQL Injection Zaafiyet Simülasyonu
 
-## Bu Proje Nedir? (Neyin Ne Olduğu)
+## Bu Proje Nedir? 
 Bu proje, web güvenliğinin en temel ve en kritik açıklarından biri olan **SQL Injection (SQL Enjeksiyonu)** zaafiyetinin nasıl oluştuğunu ve saldırganlar tarafından nasıl sömürüldüğünü uygulamalı olarak göstermek amacıyla hazırlanmış bir simülasyon kodudur. 
 
 Proje kapsamında; gerçek bir veritabanı (SQLite) kullanılarak sahte bir kullanıcı tablosu oluşturulmuş ve güvenli olmayan bir giriş (login) mekanizması simüle edilmiştir.
